@@ -1,0 +1,20 @@
+---> Setting up VENV and activating it
+
+py -m venv .venv
+.venv\Scripts\Activate.ps1
+deactivate'
+To use a specific Python version, call that interpreter directly, e.g. python3.11 -m venv .venv
+python.exe -m pip install --upgrade pip
+
+
+
+cd C:\STACK\dev\Study_Lab
+git pull                             # start of session
+# ...work...
+git status                           # what changed
+git diff                             # review before saving
+git add .
+git commit -m "feat(python): add file and json exercises"
+git push                             # end of session, at least once a day
+git lg                               # your alias: see the history graph
+
