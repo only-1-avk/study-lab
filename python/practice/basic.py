@@ -1,5 +1,9 @@
-def abc():
+'''def abc():
     print("This is a basic function in the abc module.")
 
 abc()
 print("Function executed successfully.")
+'''
+n = int(input("Please provide a number to print the squares of numbers from 0 to n-1:"))
+for i in range(n):
+    print(i*i)
