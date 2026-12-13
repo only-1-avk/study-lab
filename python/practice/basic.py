@@ -12,3 +12,6 @@ for i in range(n):
 
 # pratice 1 - temperature conversion
 
+n = int(input("Please provide a temperature: "))
+for i in range(n, n + 1):
+    print(i)
