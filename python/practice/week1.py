@@ -30,6 +30,42 @@ def interest_calculator():
     print(f"Simple Interest:   INR {si_interest:,.2f} (Total Amount: INR {si_total:,.2f})")
     print(f"Compound Interest: INR {compound_interest:,.2f} (Total Amount: INR {ci_total:,.2f})")
 
+def bmi_calculator():
+    weight = float(input("Enter the body weight in Kilogram(kg): "))
+    height_cm = float(input("Enter the body height in centimeter(cm): "))
+
+    #height conversion and calulcation
+    height_mm = height_cm / 100
+    bmi = weight / (height_mm ** 2)
+
+    if bmi < 18.5:
+        category = "Under Weight"
+    elif 18.5 < bmi < 25 :
+        category = "normal Weight"
+    elif bmi > 25:
+        category = "Over Weight"
+    else:
+        category  = 'Obese'
+
+    print(f"your BMI is {bmi:,.2f} and you lie in {category} Category!")
+
+def even_odd():
+    no = int(input("Enter a Whole number: "))
+
+    if no % 2 == 0:
+        return "Provided number is even."
+    else:
+        return "Provided number is odd."
+
+def swap():
+    a = input("Enter the first value: ")
+    b = input("Enter the second value: ")
+
+    print(f"\nBefore swap a is {a} and b is {b}")
+
+    a,b = b,a
+
+    print(f"\nAfter swap a is {a} and b is {b}")
 # --- ADD NEW PROGRAM FUNCTIONS ABOVE THIS LINE ---
 
 
@@ -38,6 +74,10 @@ def week1_practice():
     programs = {
         "1": ("Temperature Converter (C <-> F)", temp_converter),
         "2": ("Simple & Compound Interest", interest_calculator),
+        "3": ("BMI Calculator",bmi_calculator),
+        "4": ("Even or Odd number checker",even_odd),  
+        "5": ("Swap two numbers",swap)
+        
         # "3": ("Your Next Program Name", your_next_function),
     }
 
